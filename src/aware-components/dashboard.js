@@ -15,9 +15,7 @@ export default function Dashboard(props){
 	return (
 			<DashboardBox>
 				<SideBar></SideBar>
-				<DashboardContainer>
-					<DashboardHeader></DashboardHeader>
-				</DashboardContainer>
+				<DashboardHeader></DashboardHeader>
 			</DashboardBox>
 		)
 }
@@ -25,19 +23,16 @@ const DashboardBox = styled.main`
 	
 	margin-top: 15vh;
 	height: 85vh;
-	display: flex;
+	width: 100%;
+	display: grid;
+	grid-template-columns: 20% 80%
+	grid-template-rows: 10vh 75vh
 	background-color: gray;
 	
-	@media (max-width: 992px) {
-
 	
+	@media (max-width: 992px) {
 	display: flex;
 	flex-direction: column-reverse;
 	
 }
-`
-const DashboardContainer = styled.main`
-	display:  flex;
-	flex-direction: column;
-		
 `
